@@ -1,0 +1,4 @@
+barcode_18_026151007002_Geno_A4	FLAIR	transcript	1	3167	.	-	.	gene_id "A4:000"; transcript_id "dd797d55-0102-46a1-9568-004a93fb426f_barcode_18_026151007002_Geno";
+barcode_18_026151007002_Geno_A4	FLAIR	exon	1	3167	.	-	.	gene_id "A4:000"; transcript_id "dd797d55-0102-46a1-9568-004a93fb426f_barcode_18_026151007002_Geno"; exon_number "0";
+barcode_18_026151007002_Geno_A4	FLAIR	transcript	2	3167	.	+	.	gene_id "A4:000"; transcript_id "436dafb9-0403-4c65-adf9-76e1187af626_barcode_18_026151007002_Geno";
+barcode_18_026151007002_Geno_A4	FLAIR	exon	2	3167	.	+	.	gene_id "A4:000"; transcript_id "436dafb9-0403-4c65-adf9-76e1187af626_barcode_18_026151007002_Geno"; exon_number "0";

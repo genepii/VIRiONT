@@ -1,0 +1,8 @@
+REFERENCE;REF_POS;CODON;GENE;GENOTYPE;INDEL_TYPE;INDEL_SIZE_BP;CONSEQUENCE;REF_ALLELE;ALT_ALLELE;INDEL_NAME;FREQ;ALT_READS;TOTAL_DEPTH;warning
+GTD;297;-;Precore_Core / Core_mature;GTD3;FRAMESHIFT;1;FS;G;GA;precore_core_fs_pos297;0.03;45;152214;alerte! FRAMESHIFT
+GTD;297;-;Precore_Core / Core_mature;GTD3;FRAMESHIFT;1;FS;G;GT;precore_core_fs_pos297;0.06;97;152214;alerte! FRAMESHIFT
+GTD;493;-;Precore_Core / Core_mature / Polymerase;GTD3;FRAMESHIFT;1;FS;G;GC;precore_core_fs_pos493;0.05;78;152305;alerte! FRAMESHIFT
+GTD;493;-;Precore_Core / Core_mature / Polymerase;GTD3;FRAMESHIFT;1;FS;G;GA;precore_core_fs_pos493;0.11;165;152305;alerte! FRAMESHIFT
+GTD;596;-;Precore_Core / Core_mature / Polymerase;GTD3;FRAMESHIFT;-1;FS;GT;G;precore_core_fs_pos596;0.1;156;152177;alerte! FRAMESHIFT
+GTD;599;-;Precore_Core / Core_mature / Polymerase;GTD3;FRAMESHIFT;1;FS;T;TC;precore_core_fs_pos599;0.44;677;152177;alerte! FRAMESHIFT
+GTD;970;-;Polymerase;GTD3;FRAMESHIFT;1;FS;T;TA;polymerase_fs_pos970;0.05;77;151440;alerte! FRAMESHIFT

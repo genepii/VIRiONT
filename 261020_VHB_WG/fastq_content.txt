@@ -1,0 +1,23 @@
+##########################
+##### FASTQ ANALYSIS #####
+##########################
+barcode repository containing fastq/gz files and used for analysis:
+barcode_17
+barcode_18
+barcode_19
+barcode_20
+barcode_22
+
+##########################
+barcode repository containing other files than fastq/gz and ignored for analysis:
+
+
+##########################
+list of problematic files:
+
+
+##########################
+empty barcode repositories and ignored for analysis:
+barcode_02 (volumétrie négligeable : 12 Ko)
+barcode_04 (volumétrie négligeable : 8 Ko)
+barcode_21 (volumétrie négligeable : 28 Ko)

@@ -1,0 +1,16 @@
+# Output of the jpHMM. 
+#
+#   chosen parameters: 
+#	jump probability: 	1e-07
+#
+#   format: 
+#   sequence_name (bw=beam-width)
+#   start_position	 end_position	 predicted_subtype 
+#
+# predicted recombination with breakpoints based on raw sequence positions 
+# of the following sequence(s): 
+
+>barcode_18_026151007002_Geno_A4 (bw=1e-30)
+1	1364	A
+1365	3167	3'-Insertion
+

@@ -1,0 +1,13 @@
+# Output of the 'path' defined by the posterior probabilities of the query sequence(s). 
+#
+#   format: 
+#   sequence_name 
+#   start_position	 end_position	 subtype with highest posterior prob 
+#
+# output based on raw sequence positions 
+# of the following sequence(s): 
+
+>barcode_18_026151007002_Geno_A4
+1	1364	A
+1365	3167	3'-Insertion
+

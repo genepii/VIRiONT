@@ -1,0 +1,8 @@
+sample	genotype	protocol	best_cluster	total_reads	ratio_percent	ratio_num	pident	length	strand	status	merge_note
+barcode_17_026146685001	E	WG	barcode_17_026146685001_E	2	100.00	100.0	100.0	0	plus	REJECTED	Alignement compétitif (100.0% des reads totaux)
+barcode_18_026151007002	A4	WG	barcode_18_026151007002_A4	1315	100.00	100.0	100.0	3167	plus	VALIDATED	Alignement compétitif (99.8% des reads totaux)
+barcode_19_126039539601	E	WG	barcode_19_126039539601_E	40400	100.00	100.0	100.0	3182	plus	VALIDATED	Alignement compétitif (99.8% des reads totaux)
+barcode_19_126039539601	D3	WG	barcode_19_126039539601_D3	64	0.16	0.15841584158415842	100.0	0	plus	REJECTED	Alignement compétitif (0.2% des reads totaux)
+barcode_20_TPOSP037	D3	WG	barcode_20_TPOSP037_D3	154353	100.00	100.0	100.0	3132	plus	VALIDATED	Alignement compétitif (100.0% des reads totaux)
+barcode_22_TNEGP037	E	WG	barcode_22_TNEGP037_E	2	100.00	100.0	100.0	0	plus	REJECTED	Alignement compétitif (66.7% des reads totaux)
+barcode_22_TNEGP037	D3	WG	barcode_22_TNEGP037_D3	1	50.00	50.0	100.0	0	plus	REJECTED	Alignement compétitif (33.3% des reads totaux)

@@ -1,0 +1,4 @@
+strain1;strain2;diffperc;cluster;match_length
+barcode_18_026151007002_Geno_A4;barcode_19_126039539601_Geno_E;10.61;validated_consensus_all;3167
+barcode_18_026151007002_Geno_A4;barcode_20_TPOSP037_Geno_D3;10.39;validated_consensus_all;3167
+barcode_19_126039539601_Geno_E;barcode_20_TPOSP037_Geno_D3;7.72;validated_consensus_all;3161

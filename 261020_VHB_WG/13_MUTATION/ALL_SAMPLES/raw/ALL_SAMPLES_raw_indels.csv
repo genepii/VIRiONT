@@ -1,0 +1,24 @@
+REFERENCE;REF_POS;CODON;GENE;GENOTYPE;INDEL_TYPE;INDEL_SIZE_BP;CONSEQUENCE;REF_ALLELE;ALT_ALLELE;INDEL_NAME;FREQ;ALT_READS;TOTAL_DEPTH;warning
+GTA;75;-;Precore_Core;GTA4;FRAMESHIFT;1;FS;G;GT;precore_core_fs_pos75;0.23;3;1292;alerte! FRAMESHIFT
+GTA;136;-;Precore_Core / Core_mature;GTA4;FRAMESHIFT;-2;FS;TAG;T;precore_core_fs_pos136;0.15;2;1293;alerte! FRAMESHIFT
+GTA;136;-;Precore_Core / Core_mature;GTA4;FRAMESHIFT;-1;FS;TAG;TG;precore_core_fs_pos136;1.39;18;1293;alerte! FRAMESHIFT
+GTA;221;-;Precore_Core / Core_mature;GTA4;FRAMESHIFT;1;FS;T;TG;precore_core_fs_pos221;0.15;2;1293;alerte! FRAMESHIFT
+GTA;720;-;Polymerase;GTA4;FRAMESHIFT;1;FS;T;TG;polymerase_fs_pos720;68.87;896;1301;alerte! FRAMESHIFT
+GTA;722;-;Polymerase;GTA4;FRAMESHIFT;-1;FS;CT;C;polymerase_fs_pos722;69.25;901;1301;alerte! FRAMESHIFT
+GTA;874;-;Polymerase;GTA4;FRAMESHIFT;-8;FS;CATTACTTT;C;polymerase_fs_pos874;0.08;1;1303;alerte! FRAMESHIFT
+GTA;898;-;Polymerase;GTA4;FRAMESHIFT;2;FS;T;TTA;polymerase_fs_pos898;0.08;1;1304;alerte! FRAMESHIFT
+GTA;898;-;Polymerase;GTA4;FRAMESHIFT;2;FS;T;TCA;polymerase_fs_pos898;0.08;1;1304;alerte! FRAMESHIFT
+GTA;1004;-;Polymerase;GTA4;FRAMESHIFT;1;FS;G;GA;polymerase_fs_pos1004;0.08;1;1305;alerte! FRAMESHIFT
+GTA;1004;-;Polymerase;GTA4;FRAMESHIFT;4;FS;G;GGTGC;polymerase_fs_pos1004;0.08;1;1305;alerte! FRAMESHIFT
+GTA;1061;-;Polymerase / preS1;GTA4;FRAMESHIFT;1;FS;C;CT;polymerase_fs_pos1061;0.77;10;1307;alerte! FRAMESHIFT
+GTA;1101;-;Polymerase / preS1;GTA4;FRAMESHIFT;1;FS;G;GA;polymerase_fs_pos1101;0.08;1;1308;alerte! FRAMESHIFT
+GTA;2820;-;HBx / Polymerase;GTA4;FRAMESHIFT;1;FS;C;CA;hbx_fs_pos2820;0.46;6;1303;alerte! FRAMESHIFT
+GTE;2152;-;Polymerase / S_HBsAg;GTE;FRAMESHIFT;-1;FS;TC;T;polymerase_fs_pos2152;0.29;38;12989;alerte! FRAMESHIFT
+GTE;2152;-;Polymerase / S_HBsAg;GTE;FRAMESHIFT;1;FS;TC;TAC;polymerase_fs_pos2152;0.03;4;12989;alerte! FRAMESHIFT
+GTD;297;-;Precore_Core / Core_mature;GTD3;FRAMESHIFT;1;FS;G;GA;precore_core_fs_pos297;0.03;45;152214;alerte! FRAMESHIFT
+GTD;297;-;Precore_Core / Core_mature;GTD3;FRAMESHIFT;1;FS;G;GT;precore_core_fs_pos297;0.06;97;152214;alerte! FRAMESHIFT
+GTD;493;-;Precore_Core / Core_mature / Polymerase;GTD3;FRAMESHIFT;1;FS;G;GC;precore_core_fs_pos493;0.05;78;152305;alerte! FRAMESHIFT
+GTD;493;-;Precore_Core / Core_mature / Polymerase;GTD3;FRAMESHIFT;1;FS;G;GA;precore_core_fs_pos493;0.11;165;152305;alerte! FRAMESHIFT
+GTD;596;-;Precore_Core / Core_mature / Polymerase;GTD3;FRAMESHIFT;-1;FS;GT;G;precore_core_fs_pos596;0.1;156;152177;alerte! FRAMESHIFT
+GTD;599;-;Precore_Core / Core_mature / Polymerase;GTD3;FRAMESHIFT;1;FS;T;TC;precore_core_fs_pos599;0.44;677;152177;alerte! FRAMESHIFT
+GTD;970;-;Polymerase;GTD3;FRAMESHIFT;1;FS;T;TA;polymerase_fs_pos970;0.05;77;151440;alerte! FRAMESHIFT

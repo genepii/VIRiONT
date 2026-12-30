@@ -1,0 +1,8 @@
+# Output of the jpHMM. 
+#
+# Predicted recombination for the following query sequences:
+#
+# predicted subtypes for sequence 'barcode_18_026151007002_Geno_A4': 
+barcode_18_026151007002_Geno_A4	jpHMM	A	0	1363	.	+	.
+barcode_18_026151007002_Geno_A4	jpHMM	3'-Insertion	1364	3166	.	+	.
+
