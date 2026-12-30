@@ -8,6 +8,9 @@ nxf_work/
 results/
 results_nextflow/
 kraken2_*/
+261215_VHB_POL/
+261208_VHB_POL/
+261222_VHB_POL/
 
 # Donnees brutes & references
 fastq_pass/
