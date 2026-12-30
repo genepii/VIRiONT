@@ -28,3 +28,5 @@ ref_hostile/
 *.gz
 *.kraken
 *_output.txt
+*.log
+03b_PRIMERS_TRIMMED/
